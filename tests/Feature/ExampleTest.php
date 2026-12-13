@@ -83,6 +83,17 @@ class ExampleTest extends TestCase
             ->assertSeeText('O poder das perguntas certas');
     }
 
+    public function test_missing_episode_and_unknown_address_return_404(): void
+    {
+        $this->get(route('episodes.show', 'episodio-inexistente'))
+            ->assertNotFound()
+            ->assertSeeText('Página não encontrada');
+
+        $this->get('/endereco-desconhecido')
+            ->assertNotFound()
+            ->assertSeeText('Página não encontrada');
+    }
+
     public function test_saved_episodes_page_is_available(): void
     {
         $this->seed(DatabaseSeeder::class);
