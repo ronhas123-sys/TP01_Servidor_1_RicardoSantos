@@ -66,6 +66,10 @@ O projeto usa Laravel, rotas com nomes, controllers, views Blade, layout, partia
 
 Depois, abrir `http://127.0.0.1:8000`.
 
+## Empacotamento para entrega
+
+Antes de criar o ZIP para o Moodle, excluir as pastas `vendor` e `node_modules`. O ficheiro `.env` e a pasta `.git` também não devem ser incluídos.
+
 ## Repositório GitHub
 
 O repositório público está disponível em [trabalho-pratico-01-RicardoSantos](https://github.com/ronhas123-sys/trabalho-pratico-01-RicardoSantos).
